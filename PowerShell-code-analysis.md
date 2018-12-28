@@ -11,3 +11,6 @@ In the build, the community rules are checked by default and if a violation is d
 
 # CommunityAnalyzerRules
 `Invoke-ScriptAnalyzer -Path .\src\HyperVServer\HyperVServer\ -CustomRulePath .\build\CommunityAnalyzerRules -Severity Warning,Error`
+
+# Suppress rules
+[Rule Suppression](https://github.com/PowerShell/PSScriptAnalyzer/blob/master/Tests/Engine/RuleSuppression.ps1)
