@@ -1,0 +1,1 @@
+[Task Library](https://github.com/Microsoft/azure-pipelines-task-lib/blob/master/powershell/Docs/Commands.md)
