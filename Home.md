@@ -1,4 +1,4 @@
 Welcome to the AzurePipeline.HyperV wiki!
 
 
-[Code Analysis](PowerShellCodeAnalysis)
+[Code Analysis](PowerShell-code-analysis)
